@@ -1,7 +1,20 @@
-# KayKay's releases
+# Denso
 
-Installers and the update file (`latest.json`, on the `update-manifest` branch) for the
-KayKay's app (ISMS Business Management System). Installed apps update from here.
+Installers for **Denso**, the business management app for shops (sales, stock, customers,
+payments and books), and the update file installed apps read (`latest.json`, on the
+`update-manifest` branch). Installed apps update from here on their own.
+
+## Download
+
+Get the newest version from [Releases](https://github.com/KIMGITO/denso-release/releases/latest):
+
+| System | File |
+|---|---|
+| Android | `Denso-<version>-android.apk` |
+| Windows | `Denso-<version>-windows-x64-setup.msi` (installer) or `.exe` |
+| Linux | `Denso-<version>-linux-amd64.deb` or `.AppImage` |
+
+Each release lists `SHA256SUMS.txt` to check a download.
 
 ## Licence
 
@@ -15,5 +28,4 @@ Copyright (c) 2024-2026 Dennis Kimanthi. All rights reserved.
 
 ---
 
-Download the latest version from [Releases](https://github.com/KIMGITO/kaykays-releases/releases/latest).
-This repo is published automatically and holds no source code.
+Published automatically by the release pipeline. This repo holds no source code.
